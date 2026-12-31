@@ -1,13 +1,13 @@
 # E-Commerce Sales Analysis Using Python
 
 ## Project Overview
-This project focuses on analyzing E-Commerce retail sales data using Python. The main objective is to understand sales performance, identify customer purchasing patterns, analyze product demand, and generate useful business insights.
+This project focuses on analyzing E-Commerce sales data using Python. The main objective is to understand sales performance, customer purchasing behavior, product performance, and revenue trends through data analysis and visualization.
 
 ## Dataset
 - **Dataset Name:** Online Retail II
 - **Source:** UCI Machine Learning Repository
 - **Dataset Link:** https://archive.ics.uci.edu/dataset/502/online+retail+ii
-- **File Name:** `online_retail_II.xlsx`
+- **File Name:** online_retail_II.xlsx
 
 ## Technologies Used
 - Python
@@ -15,33 +15,7 @@ This project focuses on analyzing E-Commerce retail sales data using Python. The
 - NumPy
 - Matplotlib
 - Seaborn
-- VS Code / Jupyter Notebook / Google Colab
-
-## Project Workflow
-1. Data Loading and Understanding
-2. Data Cleaning and Preprocessing
-3. Handling Missing Values
-4. Removing Duplicate Records
-5. Exploratory Data Analysis (EDA)
-6. Sales and Revenue Analysis
-7. Product Performance Analysis
-8. Customer Purchasing Analysis
-9. Data Visualization
-10. Business Insights
-
-## Key Analysis
-- Analyzed overall sales and revenue performance.
-- Identified top-selling products.
-- Examined customer purchasing patterns.
-- Analyzed monthly sales trends.
-- Identified high-revenue products.
-- Visualized sales insights using charts and graphs.
-
-## Business Insights
-- Identified products contributing to higher sales.
-- Observed monthly revenue patterns.
-- Analyzed customer purchasing behavior.
-- Generated insights to support business decision-making.
+- VS Code
 
 ## Project Structure
 
@@ -51,27 +25,79 @@ Ecommerce_Sales_Analysis_Python/
 ├── dataset/
 │   └── online_retail_II.xlsx
 │
-├── E-Commerce_Sales_Analysis.ipynb
+├── outputs/
+│   ├── monthly_sales.png
+│   ├── sales_distribution.png
+│   ├── top_countries.png
+│   ├── top_customers.png
+│   └── top_products.png
 │
+├── analysis.py
+├── requirements.txt
 └── README.md
 ```
 
-## How to Run the Project
+## Analysis Performed
 
-1. Clone this repository.
-2. Install the required Python libraries.
-3. Open the Jupyter Notebook.
-4. Load the dataset.
-5. Run the cells to perform the analysis.
+1. Loaded and explored the retail sales dataset.
+2. Checked dataset shape, columns, and information.
+3. Performed data cleaning and preprocessing.
+4. Analyzed total business revenue.
+5. Analyzed total customers.
+6. Calculated Average Order Value (AOV).
+7. Analyzed monthly sales trends.
+8. Identified top-performing products.
+9. Analyzed top customers.
+10. Analyzed sales distribution across countries.
 
-Install required libraries:
+## Visualizations
+
+The project generates the following visualizations:
+
+- Monthly Sales Analysis
+- Sales Distribution
+- Top Countries by Sales
+- Top Customers Analysis
+- Top Products Analysis
+
+All generated charts are saved in the `outputs` folder.
+
+## Installation and Execution
+
+**Step 1: Clone the repository**
 
 ```bash
-pip install pandas numpy matplotlib seaborn openpyxl
+git clone YOUR_REPOSITORY_URL
 ```
 
+**Step 2: Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**Step 3: Run the Python script**
+
+```bash
+python analysis.py
+```
+
+**Step 4:** View the generated charts inside the `outputs` folder.
+
+## Key Business Metrics
+
+- Total Business Revenue
+- Total Customers
+- Average Order Value
+- Monthly Sales Performance
+- Top Products
+- Top Customers
+- Country-wise Sales Performance
+
 ## Conclusion
-This project helped analyze E-Commerce sales data and understand customer behavior, product performance, and revenue trends using Python. The analysis provides useful insights that can support business decisions and improve sales performance.
+
+This project demonstrates the use of Python for E-Commerce sales analysis. By analyzing customer behavior, product performance, and revenue trends, the project provides meaningful business insights that can support data-driven decision-making.
 
 ## Author
+
 Data Analyst | Python | SQL | Power BI
