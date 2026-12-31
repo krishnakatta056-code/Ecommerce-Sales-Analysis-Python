@@ -15,7 +15,7 @@ This project focuses on analyzing E-Commerce retail sales data using Python. The
 - NumPy
 - Matplotlib
 - Seaborn
-- Jupyter Notebook / Google Colab
+- VS Code / Jupyter Notebook / Google Colab
 
 ## Project Workflow
 1. Data Loading and Understanding
